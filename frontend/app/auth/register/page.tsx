@@ -1,9 +1,11 @@
 "use client";
 
 import { useState } from "react";
+import { useRouter } from "next/navigation";
 import Link from "next/link";
 
 export default function RegisterPage() {
+    const router = useRouter();
     const [name, setName] = useState("");
     const [email, setEmail] = useState("");
     const [password, setPassword] = useState("");
@@ -50,6 +52,8 @@ export default function RegisterPage() {
         // TODO: Implement actual registration logic
         await new Promise((resolve) => setTimeout(resolve, 1500));
         setIsLoading(false);
+        // Redirect to consent page after successful registration
+        router.push("/auth/consent");
     };
 
     const clearError = (field: keyof typeof errors) => {

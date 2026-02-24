@@ -439,6 +439,636 @@
     animation: spin 0.6s linear infinite;
     display: inline-block;
   }
+
+  /* ===== Consent Page ===== */
+  .consent-page {
+    min-height: 100vh;
+    background: var(--background);
+    display: flex;
+    justify-content: center;
+    padding: 2rem 1rem;
+  }
+
+  .consent-container {
+    width: 100%;
+    max-width: 720px;
+    animation: fadeInUp 0.5s ease;
+  }
+
+  /* Consent Header */
+  .consent-header {
+    text-align: center;
+    margin-bottom: 2.5rem;
+  }
+
+  .consent-header .auth-logo {
+    justify-content: center;
+    margin-bottom: 1.5rem;
+  }
+
+  .consent-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 0.4rem 1rem;
+    background: linear-gradient(135deg, var(--primary-light), rgba(0, 201, 167, 0.1));
+    border: 1px solid var(--primary);
+    border-radius: 999px;
+    font-size: 0.8rem;
+    font-weight: 600;
+    color: var(--primary);
+    margin-bottom: 1.25rem;
+  }
+
+  .consent-badge-icon {
+    font-size: 1rem;
+  }
+
+  .consent-header h1 {
+    font-size: 2rem;
+    font-weight: 700;
+    color: var(--text-primary);
+    margin-bottom: 0.75rem;
+    letter-spacing: -0.03em;
+  }
+
+  .consent-intro {
+    font-size: 1rem;
+    color: var(--text-secondary);
+    max-width: 520px;
+    margin: 0 auto;
+    line-height: 1.7;
+  }
+
+  /* Consent Sections (Accordion) */
+  .consent-sections {
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+    margin-bottom: 2rem;
+  }
+
+  .consent-section {
+    background: var(--surface);
+    border: 1.5px solid var(--border);
+    border-radius: var(--radius-lg);
+    overflow: hidden;
+    transition: all var(--transition-normal);
+  }
+
+  .consent-section:hover {
+    border-color: var(--primary);
+    box-shadow: var(--shadow-sm);
+  }
+
+  .consent-section.expanded {
+    border-color: var(--primary);
+    box-shadow: 0 4px 16px rgba(108, 99, 255, 0.12);
+  }
+
+  .consent-section-ai {
+    border-color: rgba(255, 170, 0, 0.3);
+  }
+
+  .consent-section-ai:hover,
+  .consent-section-ai.expanded {
+    border-color: #ffaa00;
+    box-shadow: 0 4px 16px rgba(255, 170, 0, 0.12);
+  }
+
+  .consent-section-header {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 1.25rem 1.5rem;
+    background: none;
+    border: none;
+    cursor: pointer;
+    text-align: left;
+    transition: background var(--transition-fast);
+  }
+
+  .consent-section-header:hover {
+    background: var(--surface-secondary);
+  }
+
+  .consent-section-title {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+  }
+
+  .consent-section-icon {
+    font-size: 1.5rem;
+    width: 44px;
+    height: 44px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: var(--surface-secondary);
+    border-radius: var(--radius-md);
+    flex-shrink: 0;
+  }
+
+  .consent-section-title h2 {
+    font-size: 1rem;
+    font-weight: 650;
+    color: var(--text-primary);
+    margin-bottom: 0.15rem;
+  }
+
+  .consent-section-title p {
+    font-size: 0.8rem;
+    color: var(--text-muted);
+  }
+
+  .consent-chevron {
+    font-size: 1.2rem;
+    color: var(--text-muted);
+    transition: transform var(--transition-normal);
+    flex-shrink: 0;
+  }
+
+  .consent-section.expanded .consent-chevron {
+    transform: rotate(180deg);
+  }
+
+  .consent-section-body {
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.4s cubic-bezier(0.4, 0, 0.2, 1), padding 0.3s ease;
+    padding: 0 1.5rem;
+  }
+
+  .consent-section.expanded .consent-section-body {
+    max-height: 800px;
+    padding: 0 1.5rem 1.5rem;
+  }
+
+  /* Data Collection Grid */
+  .consent-data-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1rem;
+  }
+
+  .consent-data-item {
+    display: flex;
+    gap: 0.85rem;
+    align-items: flex-start;
+    padding: 0.85rem;
+    background: var(--surface-secondary);
+    border-radius: var(--radius-md);
+  }
+
+  .consent-data-icon {
+    font-size: 1.3rem;
+    flex-shrink: 0;
+    margin-top: 0.1rem;
+  }
+
+  .consent-data-item strong {
+    display: block;
+    font-size: 0.9rem;
+    color: var(--text-primary);
+    margin-bottom: 0.2rem;
+  }
+
+  .consent-data-item p {
+    font-size: 0.825rem;
+    color: var(--text-secondary);
+    line-height: 1.5;
+  }
+
+  /* Purpose List */
+  .consent-purpose-list {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 0.85rem;
+    margin-bottom: 1rem;
+  }
+
+  .consent-purpose-list li {
+    display: flex;
+    gap: 0.75rem;
+    align-items: flex-start;
+    font-size: 0.875rem;
+    color: var(--text-secondary);
+    line-height: 1.6;
+  }
+
+  .consent-check {
+    color: var(--success);
+    font-weight: 700;
+    font-size: 1rem;
+    flex-shrink: 0;
+    margin-top: 0.1rem;
+  }
+
+  .consent-note {
+    display: flex;
+    gap: 0.6rem;
+    align-items: flex-start;
+    padding: 0.85rem 1rem;
+    background: var(--primary-light);
+    border-radius: var(--radius-md);
+    font-size: 0.825rem;
+    color: var(--text-secondary);
+    line-height: 1.6;
+  }
+
+  /* Protection Grid */
+  .consent-protection-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 0.75rem;
+  }
+
+  .consent-protection-card {
+    padding: 1rem;
+    background: var(--surface-secondary);
+    border-radius: var(--radius-md);
+    text-align: center;
+  }
+
+  .consent-protection-icon {
+    font-size: 1.5rem;
+    display: block;
+    margin-bottom: 0.5rem;
+  }
+
+  .consent-protection-card h3 {
+    font-size: 0.85rem;
+    font-weight: 650;
+    color: var(--text-primary);
+    margin-bottom: 0.3rem;
+  }
+
+  .consent-protection-card p {
+    font-size: 0.78rem;
+    color: var(--text-secondary);
+    line-height: 1.5;
+  }
+
+  /* AI Disclaimer */
+  .consent-ai-banner {
+    display: flex;
+    gap: 0.6rem;
+    align-items: center;
+    padding: 0.85rem 1rem;
+    background: rgba(255, 170, 0, 0.08);
+    border: 1px solid rgba(255, 170, 0, 0.25);
+    border-radius: var(--radius-md);
+    margin-bottom: 1rem;
+  }
+
+  .consent-ai-banner-icon {
+    font-size: 1.2rem;
+    flex-shrink: 0;
+  }
+
+  .consent-ai-banner p {
+    font-size: 0.85rem;
+    color: var(--text-primary);
+    line-height: 1.5;
+  }
+
+  .consent-ai-list {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+    margin-bottom: 1rem;
+  }
+
+  .consent-ai-list li {
+    display: flex;
+    gap: 0.75rem;
+    align-items: flex-start;
+    font-size: 0.85rem;
+    color: var(--text-secondary);
+    line-height: 1.6;
+  }
+
+  .consent-ai-dot {
+    width: 6px;
+    height: 6px;
+    min-width: 6px;
+    background: #ffaa00;
+    border-radius: 50%;
+    margin-top: 0.5rem;
+  }
+
+  .consent-emergency {
+    padding: 0.85rem 1rem;
+    background: rgba(239, 68, 68, 0.06);
+    border: 1px solid rgba(239, 68, 68, 0.2);
+    border-radius: var(--radius-md);
+    font-size: 0.825rem;
+    color: var(--text-secondary);
+    line-height: 1.6;
+  }
+
+  /* Consent Actions */
+  .consent-actions {
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+    margin-bottom: 1.5rem;
+  }
+
+  .consent-agree-btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    padding: 1rem 1.5rem;
+    font-size: 1.05rem;
+  }
+
+  .consent-disagree-btn {
+    width: 100%;
+    padding: 0.85rem 1.5rem;
+    font-size: 0.9rem;
+    font-weight: 500;
+    color: var(--error);
+    background: transparent;
+    border: 1.5px solid rgba(239, 68, 68, 0.25);
+    border-radius: var(--radius-md);
+    cursor: pointer;
+    transition: all var(--transition-normal);
+  }
+
+  .consent-disagree-btn:hover {
+    background: rgba(239, 68, 68, 0.06);
+    border-color: var(--error);
+  }
+
+  .consent-footer {
+    text-align: center;
+    font-size: 0.78rem;
+    color: var(--text-muted);
+    line-height: 1.7;
+    max-width: 560px;
+    margin: 0 auto;
+    padding-bottom: 2rem;
+  }
+
+  /* Delete Confirmation Modal */
+  .consent-modal-overlay {
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.5);
+    backdrop-filter: blur(4px);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 100;
+    padding: 1rem;
+    animation: fadeIn 0.2s ease;
+  }
+
+  .consent-modal {
+    background: var(--surface);
+    border-radius: var(--radius-xl);
+    padding: 2.5rem 2rem;
+    max-width: 420px;
+    width: 100%;
+    text-align: center;
+    box-shadow: var(--shadow-xl);
+    animation: fadeInUp 0.3s ease;
+  }
+
+  .consent-modal-icon {
+    font-size: 2.5rem;
+    margin-bottom: 1rem;
+  }
+
+  .consent-modal h2 {
+    font-size: 1.35rem;
+    font-weight: 700;
+    color: var(--text-primary);
+    margin-bottom: 0.75rem;
+  }
+
+  .consent-modal p {
+    font-size: 0.9rem;
+    color: var(--text-secondary);
+    line-height: 1.6;
+    margin-bottom: 1.5rem;
+  }
+
+  .consent-modal-actions {
+    display: flex;
+    gap: 0.75rem;
+  }
+
+  .consent-modal-cancel {
+    flex: 1;
+    padding: 0.75rem 1rem;
+    font-size: 0.9rem;
+    font-weight: 600;
+    color: var(--text-primary);
+    background: var(--surface-secondary);
+    border: 1.5px solid var(--border);
+    border-radius: var(--radius-md);
+    cursor: pointer;
+    transition: all var(--transition-fast);
+  }
+
+  .consent-modal-cancel:hover {
+    background: var(--border);
+  }
+
+  .consent-modal-delete {
+    flex: 1;
+    padding: 0.75rem 1rem;
+    font-size: 0.9rem;
+    font-weight: 600;
+    color: #ffffff;
+    background: var(--error);
+    border: none;
+    border-radius: var(--radius-md);
+    cursor: pointer;
+    transition: all var(--transition-fast);
+  }
+
+  .consent-modal-delete:hover {
+    background: #dc2626;
+    box-shadow: 0 4px 12px rgba(239, 68, 68, 0.3);
+  }
+
+  .consent-modal-delete:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+  }
+
+  /* ===== Your Rights Section ===== */
+  .consent-rights {
+    background: var(--surface);
+    border: 1.5px solid var(--border);
+    border-radius: var(--radius-lg);
+    padding: 1.5rem;
+    margin-bottom: 1.5rem;
+  }
+
+  .consent-rights h3 {
+    font-size: 1.05rem;
+    font-weight: 700;
+    color: var(--text-primary);
+    margin-bottom: 1rem;
+  }
+
+  .consent-rights ul {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+  }
+
+  .consent-rights li {
+    display: flex;
+    align-items: flex-start;
+    gap: 0.65rem;
+    font-size: 0.875rem;
+    color: var(--text-secondary);
+    line-height: 1.6;
+  }
+
+  .consent-rights-icon {
+    font-size: 1rem;
+    flex-shrink: 0;
+    margin-top: 0.1rem;
+  }
+
+  /* ===== Consent Checkboxes ===== */
+  .consent-checkboxes {
+    background: var(--surface);
+    border: 1.5px solid var(--border);
+    border-radius: var(--radius-lg);
+    padding: 1.5rem;
+    margin-bottom: 2rem;
+  }
+
+  .consent-checkboxes h3 {
+    font-size: 1.05rem;
+    font-weight: 700;
+    color: var(--text-primary);
+    margin-bottom: 1.25rem;
+  }
+
+  .consent-checkbox-group {
+    margin-bottom: 1.25rem;
+  }
+
+  .consent-checkbox-group:last-child {
+    margin-bottom: 0;
+  }
+
+  .consent-checkbox-label-tag {
+    display: inline-block;
+    font-size: 0.7rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    padding: 0.2rem 0.6rem;
+    border-radius: 999px;
+    margin-bottom: 0.75rem;
+  }
+
+  .consent-checkbox-label-tag.required {
+    background: rgba(239, 68, 68, 0.1);
+    color: var(--error);
+    border: 1px solid rgba(239, 68, 68, 0.25);
+  }
+
+  .consent-checkbox-label-tag.optional {
+    background: rgba(108, 99, 255, 0.08);
+    color: var(--primary);
+    border: 1px solid rgba(108, 99, 255, 0.2);
+  }
+
+  .consent-checkbox {
+    display: flex;
+    align-items: flex-start;
+    gap: 0.75rem;
+    padding: 0.85rem 1rem;
+    background: var(--surface-secondary);
+    border-radius: var(--radius-md);
+    cursor: pointer;
+    transition: all var(--transition-fast);
+    margin-bottom: 0.5rem;
+    border: 1.5px solid transparent;
+  }
+
+  .consent-checkbox:hover {
+    border-color: var(--primary);
+    background: var(--primary-light);
+  }
+
+  .consent-checkbox input[type="checkbox"] {
+    display: none;
+  }
+
+  .consent-checkbox-custom {
+    width: 22px;
+    height: 22px;
+    min-width: 22px;
+    border: 2px solid var(--border);
+    border-radius: 6px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: all var(--transition-fast);
+    margin-top: 0.1rem;
+    position: relative;
+  }
+
+  .consent-checkbox-custom::after {
+    content: "✓";
+    font-size: 0.75rem;
+    font-weight: 700;
+    color: #fff;
+    opacity: 0;
+    transition: opacity var(--transition-fast);
+  }
+
+  .consent-checkbox input:checked+.consent-checkbox-custom {
+    background: var(--primary);
+    border-color: var(--primary);
+  }
+
+  .consent-checkbox input:checked+.consent-checkbox-custom::after {
+    opacity: 1;
+  }
+
+  .consent-checkbox-text {
+    font-size: 0.85rem;
+    color: var(--text-secondary);
+    line-height: 1.6;
+  }
+
+  /* Disabled agree button state */
+  .consent-btn-disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+    box-shadow: none;
+  }
+
+  .consent-btn-disabled:hover {
+    transform: none;
+    box-shadow: none;
+  }
+
+  .consent-hint {
+    text-align: center;
+    font-size: 0.8rem;
+    color: var(--text-muted);
+    font-style: italic;
+    margin-top: -0.25rem;
+  }
 }
 
 /* ===== Keyframes (must be outside @layer) ===== */
@@ -498,6 +1128,16 @@
   }
 }
 
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+
+  to {
+    opacity: 1;
+  }
+}
+
 /* ===== Responsive (must be outside @layer for media queries) ===== */
 @media (min-width: 900px) {
   .auth-right {
@@ -512,5 +1152,17 @@
 
   .auth-card h1 {
     font-size: 1.5rem;
+  }
+
+  .consent-header h1 {
+    font-size: 1.5rem;
+  }
+
+  .consent-protection-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .consent-modal-actions {
+    flex-direction: column;
   }
 }
