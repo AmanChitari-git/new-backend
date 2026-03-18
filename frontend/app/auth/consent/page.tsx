@@ -46,8 +46,8 @@ export default function ConsentPage() {
         await new Promise((resolve) => setTimeout(resolve, 1000));
         setIsAgreeing(false);
 
-        // Navigate to login after consent
-        router.push("/auth/login");
+        // Navigate to profile setup after consent
+        router.push("/onboarding/profile");
     };
 
     const handleDeleteAccount = async () => {

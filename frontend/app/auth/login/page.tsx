@@ -34,6 +34,8 @@ export default function LoginPage() {
         // TODO: Implement actual login logic
         await new Promise((resolve) => setTimeout(resolve, 1500));
         setIsLoading(false);
+        // Returning user → go straight to main dashboard
+        window.location.href = "/dashboard";
     };
 
     return (

@@ -1,0 +1,896 @@
+Age,BMI,Stress Level,Exercise Frequency,Sleep Hours,Diet,Cycle Length,Period Length,Symptoms,days_to_next_cycle
+18,29.28,2,Moderate,5.4,Low Carb,26,7,Headache,26
+18,29.28,2,Moderate,5.4,Low Carb,32,5,Fatigue,32
+18,29.28,2,Moderate,5.4,Low Carb,41,7,Fatigue,41
+18,29.28,2,Moderate,5.4,Low Carb,27,3,Fatigue,27
+18,29.28,2,Moderate,5.4,Low Carb,42,5,Cramps,42
+18,29.28,2,Moderate,5.4,Low Carb,41,5,Fatigue,41
+18,29.28,2,Moderate,5.4,Low Carb,31,4,Headache,31
+18,29.28,2,Moderate,5.4,Low Carb,48,7,Fatigue,48
+18,29.28,2,Moderate,5.4,Low Carb,29,3,Fatigue,29
+18,29.28,2,Moderate,5.4,Low Carb,47,4,Headache,47
+18,29.28,2,Moderate,5.4,Low Carb,42,4,Mood Swings,42
+34,29.57,4,Low,5.4,Low Carb,26,4,Bloating,26
+34,29.57,4,Low,5.4,Low Carb,34,6,Bloating,34
+34,29.57,4,Low,5.4,Low Carb,38,7,Fatigue,38
+34,29.57,4,Low,5.4,Low Carb,29,4,Mood Swings,29
+34,29.57,4,Low,5.4,Low Carb,34,5,Bloating,34
+34,29.57,4,Low,5.4,Low Carb,31,7,Fatigue,31
+34,29.57,4,Low,5.4,Low Carb,34,4,Mood Swings,34
+34,29.57,4,Low,5.4,Low Carb,47,7,Mood Swings,47
+34,29.57,4,Low,5.4,Low Carb,37,5,Headache,37
+22,29.44,1,Moderate,8.6,Vegetarian,50,4,Cramps,50
+22,29.44,1,Moderate,8.6,Vegetarian,40,4,Cramps,40
+22,29.44,1,Moderate,8.6,Vegetarian,25,5,Cramps,25
+22,29.44,1,Moderate,8.6,Vegetarian,38,3,Headache,38
+22,29.44,1,Moderate,8.6,Vegetarian,40,3,Bloating,40
+22,29.44,1,Moderate,8.6,Vegetarian,49,3,Headache,49
+22,29.44,1,Moderate,8.6,Vegetarian,28,3,Mood Swings,28
+22,29.44,1,Moderate,8.6,Vegetarian,37,5,Fatigue,37
+22,29.44,1,Moderate,8.6,Vegetarian,49,6,Headache,49
+22,29.44,1,Moderate,8.6,Vegetarian,46,4,Bloating,46
+25,25.68,2,Moderate,8.3,Vegetarian,38,3,Cramps,38
+25,25.68,2,Moderate,8.3,Vegetarian,43,6,Mood Swings,43
+25,25.68,2,Moderate,8.3,Vegetarian,40,6,Fatigue,40
+25,25.68,2,Moderate,8.3,Vegetarian,39,5,Headache,39
+25,25.68,2,Moderate,8.3,Vegetarian,31,5,Cramps,31
+25,25.68,2,Moderate,8.3,Vegetarian,49,4,Bloating,49
+25,25.68,2,Moderate,8.3,Vegetarian,48,4,Mood Swings,48
+25,25.68,2,Moderate,8.3,Vegetarian,36,4,Bloating,36
+25,25.68,2,Moderate,8.3,Vegetarian,29,5,Fatigue,29
+25,25.68,2,Moderate,8.3,Vegetarian,49,6,Mood Swings,49
+25,25.27,1,High,6.3,Low Carb,46,7,Fatigue,46
+25,25.27,1,High,6.3,Low Carb,45,7,Fatigue,45
+25,25.27,1,High,6.3,Low Carb,38,5,Headache,38
+25,25.27,1,High,6.3,Low Carb,28,6,Bloating,28
+25,25.27,1,High,6.3,Low Carb,30,5,Mood Swings,30
+25,25.27,1,High,6.3,Low Carb,36,6,Bloating,36
+25,25.27,1,High,6.3,Low Carb,37,6,Cramps,37
+25,25.27,1,High,6.3,Low Carb,38,5,Fatigue,38
+25,25.27,1,High,6.3,Low Carb,47,5,Bloating,47
+25,25.27,1,High,6.3,Low Carb,43,3,Fatigue,43
+25,25.27,1,High,6.3,Low Carb,40,6,Bloating,40
+25,25.27,1,High,6.3,Low Carb,32,3,Mood Swings,32
+44,25.87,5,Low,6.1,Low Carb,30,7,Bloating,30
+44,25.87,5,Low,6.1,Low Carb,39,6,Mood Swings,39
+44,25.87,5,Low,6.1,Low Carb,38,3,Bloating,38
+44,25.87,5,Low,6.1,Low Carb,26,5,Cramps,26
+44,25.87,5,Low,6.1,Low Carb,35,4,Headache,35
+44,25.87,5,Low,6.1,Low Carb,50,5,Bloating,50
+44,25.87,5,Low,6.1,Low Carb,46,6,Bloating,46
+44,25.87,5,Low,6.1,Low Carb,25,5,Cramps,25
+44,25.87,5,Low,6.1,Low Carb,34,5,Fatigue,34
+25,28.98,5,Moderate,7.5,Balanced,40,4,Cramps,40
+25,28.98,5,Moderate,7.5,Balanced,26,5,Bloating,26
+25,28.98,5,Moderate,7.5,Balanced,42,6,Cramps,42
+25,28.98,5,Moderate,7.5,Balanced,38,6,Bloating,38
+25,28.98,5,Moderate,7.5,Balanced,42,3,Bloating,42
+25,28.98,5,Moderate,7.5,Balanced,47,3,Fatigue,47
+37,24.14,4,Moderate,5.1,Low Carb,25,7,Bloating,25
+37,24.14,4,Moderate,5.1,Low Carb,25,7,Cramps,25
+37,24.14,4,Moderate,5.1,Low Carb,25,5,Cramps,25
+37,24.14,4,Moderate,5.1,Low Carb,28,3,Fatigue,28
+37,24.14,4,Moderate,5.1,Low Carb,48,6,Headache,48
+37,24.14,4,Moderate,5.1,Low Carb,29,4,Fatigue,29
+37,24.14,4,Moderate,5.1,Low Carb,26,6,Fatigue,26
+37,24.14,4,Moderate,5.1,Low Carb,27,4,Bloating,27
+37,24.14,4,Moderate,5.1,Low Carb,47,4,Headache,47
+37,24.14,4,Moderate,5.1,Low Carb,35,5,Bloating,35
+37,24.14,4,Moderate,5.1,Low Carb,35,4,Bloating,35
+24,25.2,1,High,5.7,Balanced,30,4,Cramps,30
+24,25.2,1,High,5.7,Balanced,33,6,Bloating,33
+24,25.2,1,High,5.7,Balanced,29,7,Headache,29
+24,25.2,1,High,5.7,Balanced,29,4,Fatigue,29
+24,25.2,1,High,5.7,Balanced,35,6,Bloating,35
+24,25.2,1,High,5.7,Balanced,28,5,Bloating,28
+24,25.2,1,High,5.7,Balanced,41,7,Headache,41
+24,25.2,1,High,5.7,Balanced,40,6,Headache,40
+24,25.2,1,High,5.7,Balanced,47,3,Bloating,47
+24,25.2,1,High,5.7,Balanced,29,3,Mood Swings,29
+24,25.2,1,High,5.7,Balanced,37,6,Mood Swings,37
+24,25.2,1,High,5.7,Balanced,28,4,Mood Swings,28
+33,22.99,3,High,7.1,Vegetarian,43,5,Cramps,43
+33,22.99,3,High,7.1,Vegetarian,30,5,Cramps,30
+33,22.99,3,High,7.1,Vegetarian,47,3,Fatigue,47
+33,22.99,3,High,7.1,Vegetarian,42,5,Bloating,42
+33,22.99,3,High,7.1,Vegetarian,37,6,Headache,37
+33,22.99,3,High,7.1,Vegetarian,38,7,Bloating,38
+20,28.33,5,Low,5.8,High Sugar,43,3,Fatigue,43
+20,28.33,5,Low,5.8,High Sugar,44,7,Headache,44
+20,28.33,5,Low,5.8,High Sugar,42,5,Mood Swings,42
+20,28.33,5,Low,5.8,High Sugar,28,3,Mood Swings,28
+20,28.33,5,Low,5.8,High Sugar,28,3,Bloating,28
+20,28.33,5,Low,5.8,High Sugar,36,5,Cramps,36
+20,28.33,5,Low,5.8,High Sugar,43,4,Headache,43
+20,28.33,5,Low,5.8,High Sugar,27,4,Headache,27
+20,28.33,5,Low,5.8,High Sugar,38,4,Mood Swings,38
+20,28.33,5,Low,5.8,High Sugar,26,6,Mood Swings,26
+29,29.49,4,High,5.5,High Sugar,37,4,Headache,37
+29,29.49,4,High,5.5,High Sugar,31,4,Cramps,31
+29,29.49,4,High,5.5,High Sugar,38,6,Headache,38
+29,29.49,4,High,5.5,High Sugar,47,5,Mood Swings,47
+29,29.49,4,High,5.5,High Sugar,41,5,Cramps,41
+29,29.49,4,High,5.5,High Sugar,49,4,Mood Swings,49
+29,29.49,4,High,5.5,High Sugar,39,4,Mood Swings,39
+29,29.49,4,High,5.5,High Sugar,30,3,Mood Swings,30
+29,29.49,4,High,5.5,High Sugar,38,7,Headache,38
+29,29.49,4,High,5.5,High Sugar,40,4,Fatigue,40
+29,29.49,4,High,5.5,High Sugar,50,3,Mood Swings,50
+35,22.46,3,Moderate,8.6,High Sugar,46,3,Cramps,46
+35,22.46,3,Moderate,8.6,High Sugar,30,6,Mood Swings,30
+35,22.46,3,Moderate,8.6,High Sugar,35,6,Bloating,35
+35,22.46,3,Moderate,8.6,High Sugar,25,3,Fatigue,25
+35,22.46,3,Moderate,8.6,High Sugar,35,4,Bloating,35
+35,22.46,3,Moderate,8.6,High Sugar,48,7,Cramps,48
+35,22.46,3,Moderate,8.6,High Sugar,41,7,Bloating,41
+35,22.46,3,Moderate,8.6,High Sugar,41,7,Headache,41
+35,22.46,3,Moderate,8.6,High Sugar,48,7,Bloating,48
+35,22.46,3,Moderate,8.6,High Sugar,35,5,Fatigue,35
+35,22.46,3,Moderate,8.6,High Sugar,28,5,Headache,28
+26,19.22,2,Low,6.2,High Sugar,40,3,Cramps,40
+26,19.22,2,Low,6.2,High Sugar,39,6,Headache,39
+26,19.22,2,Low,6.2,High Sugar,27,6,Mood Swings,27
+26,19.22,2,Low,6.2,High Sugar,33,3,Cramps,33
+26,19.22,2,Low,6.2,High Sugar,46,3,Fatigue,46
+26,19.22,2,Low,6.2,High Sugar,32,6,Mood Swings,32
+26,19.22,2,Low,6.2,High Sugar,40,4,Cramps,40
+26,19.22,2,Low,6.2,High Sugar,28,6,Fatigue,28
+39,26.63,5,High,7.0,Balanced,42,6,Cramps,42
+39,26.63,5,High,7.0,Balanced,33,6,Mood Swings,33
+39,26.63,5,High,7.0,Balanced,34,4,Mood Swings,34
+39,26.63,5,High,7.0,Balanced,45,7,Fatigue,45
+39,26.63,5,High,7.0,Balanced,27,7,Fatigue,27
+39,26.63,5,High,7.0,Balanced,47,3,Mood Swings,47
+39,26.63,5,High,7.0,Balanced,36,6,Bloating,36
+23,27.15,2,Moderate,6.8,Balanced,35,3,Bloating,35
+23,27.15,2,Moderate,6.8,Balanced,44,7,Mood Swings,44
+23,27.15,2,Moderate,6.8,Balanced,26,3,Cramps,26
+23,27.15,2,Moderate,6.8,Balanced,28,4,Headache,28
+23,27.15,2,Moderate,6.8,Balanced,27,6,Mood Swings,27
+23,27.15,2,Moderate,6.8,Balanced,42,4,Cramps,42
+23,27.15,2,Moderate,6.8,Balanced,31,7,Cramps,31
+23,27.15,2,Moderate,6.8,Balanced,36,5,Bloating,36
+41,23.92,5,High,7.8,High Sugar,26,3,Headache,26
+41,23.92,5,High,7.8,High Sugar,26,3,Headache,26
+41,23.92,5,High,7.8,High Sugar,49,7,Bloating,49
+41,23.92,5,High,7.8,High Sugar,37,7,Fatigue,37
+41,23.92,5,High,7.8,High Sugar,35,4,Fatigue,35
+41,23.92,5,High,7.8,High Sugar,26,7,Bloating,26
+41,23.92,5,High,7.8,High Sugar,35,5,Cramps,35
+41,23.92,5,High,7.8,High Sugar,47,4,Mood Swings,47
+41,23.92,5,High,7.8,High Sugar,38,4,Mood Swings,38
+41,23.92,5,High,7.8,High Sugar,38,7,Bloating,38
+20,26.92,1,High,6.1,Balanced,42,6,Fatigue,42
+20,26.92,1,High,6.1,Balanced,40,5,Bloating,40
+20,26.92,1,High,6.1,Balanced,25,7,Headache,25
+20,26.92,1,High,6.1,Balanced,26,4,Mood Swings,26
+20,26.92,1,High,6.1,Balanced,42,5,Headache,42
+20,26.92,1,High,6.1,Balanced,31,4,Cramps,31
+20,26.92,1,High,6.1,Balanced,35,5,Bloating,35
+20,26.92,1,High,6.1,Balanced,31,5,Fatigue,31
+20,26.92,1,High,6.1,Balanced,41,3,Cramps,41
+20,26.92,1,High,6.1,Balanced,44,4,Cramps,44
+20,26.92,1,High,6.1,Balanced,26,4,Mood Swings,26
+21,21.57,1,Low,8.0,Balanced,38,7,Cramps,38
+21,21.57,1,Low,8.0,Balanced,33,7,Headache,33
+21,21.57,1,Low,8.0,Balanced,46,4,Mood Swings,46
+21,21.57,1,Low,8.0,Balanced,44,5,Mood Swings,44
+21,21.57,1,Low,8.0,Balanced,42,3,Mood Swings,42
+21,21.57,1,Low,8.0,Balanced,28,4,Bloating,28
+21,21.57,1,Low,8.0,Balanced,37,7,Mood Swings,37
+45,24.82,4,Low,7.5,Low Carb,29,7,Bloating,29
+45,24.82,4,Low,7.5,Low Carb,43,7,Bloating,43
+45,24.82,4,Low,7.5,Low Carb,29,5,Bloating,29
+45,24.82,4,Low,7.5,Low Carb,39,3,Cramps,39
+45,24.82,4,Low,7.5,Low Carb,36,6,Bloating,36
+45,24.82,4,Low,7.5,Low Carb,47,3,Fatigue,47
+45,24.82,4,Low,7.5,Low Carb,34,7,Fatigue,34
+19,23.6,5,Low,5.6,Balanced,30,7,Cramps,30
+19,23.6,5,Low,5.6,Balanced,50,6,Fatigue,50
+19,23.6,5,Low,5.6,Balanced,48,7,Cramps,48
+19,23.6,5,Low,5.6,Balanced,33,4,Bloating,33
+19,23.6,5,Low,5.6,Balanced,32,7,Cramps,32
+19,23.6,5,Low,5.6,Balanced,41,6,Mood Swings,41
+19,23.6,5,Low,5.6,Balanced,31,3,Fatigue,31
+33,28.82,4,High,8.7,Vegetarian,37,5,Fatigue,37
+33,28.82,4,High,8.7,Vegetarian,41,5,Headache,41
+33,28.82,4,High,8.7,Vegetarian,29,3,Cramps,29
+33,28.82,4,High,8.7,Vegetarian,42,4,Bloating,42
+33,28.82,4,High,8.7,Vegetarian,46,7,Headache,46
+33,28.82,4,High,8.7,Vegetarian,49,3,Headache,49
+44,24.97,1,Low,5.2,Balanced,49,4,Bloating,49
+44,24.97,1,Low,5.2,Balanced,48,6,Bloating,48
+44,24.97,1,Low,5.2,Balanced,29,3,Mood Swings,29
+44,24.97,1,Low,5.2,Balanced,37,3,Headache,37
+44,24.97,1,Low,5.2,Balanced,29,7,Bloating,29
+44,24.97,1,Low,5.2,Balanced,31,7,Mood Swings,31
+44,24.97,1,Low,5.2,Balanced,31,4,Bloating,31
+19,27.84,3,High,8.8,Vegetarian,42,4,Mood Swings,42
+19,27.84,3,High,8.8,Vegetarian,45,4,Cramps,45
+19,27.84,3,High,8.8,Vegetarian,29,4,Headache,29
+19,27.84,3,High,8.8,Vegetarian,40,4,Mood Swings,40
+19,27.84,3,High,8.8,Vegetarian,31,6,Fatigue,31
+19,27.84,3,High,8.8,Vegetarian,40,6,Fatigue,40
+19,27.84,3,High,8.8,Vegetarian,38,5,Fatigue,38
+19,27.84,3,High,8.8,Vegetarian,26,6,Bloating,26
+19,27.84,3,High,8.8,Vegetarian,29,4,Mood Swings,29
+19,27.84,3,High,8.8,Vegetarian,33,7,Mood Swings,33
+26,29.46,2,High,8.0,Vegetarian,46,4,Headache,46
+26,29.46,2,High,8.0,Vegetarian,38,4,Fatigue,38
+26,29.46,2,High,8.0,Vegetarian,45,7,Cramps,45
+26,29.46,2,High,8.0,Vegetarian,43,7,Headache,43
+26,29.46,2,High,8.0,Vegetarian,33,5,Fatigue,33
+26,29.46,2,High,8.0,Vegetarian,30,5,Mood Swings,30
+26,29.46,2,High,8.0,Vegetarian,33,4,Cramps,33
+28,22.81,2,High,7.3,Balanced,33,3,Mood Swings,33
+28,22.81,2,High,7.3,Balanced,39,5,Fatigue,39
+28,22.81,2,High,7.3,Balanced,47,3,Bloating,47
+28,22.81,2,High,7.3,Balanced,46,5,Bloating,46
+28,22.81,2,High,7.3,Balanced,48,5,Headache,48
+28,22.81,2,High,7.3,Balanced,45,6,Mood Swings,45
+28,22.81,2,High,7.3,Balanced,50,4,Cramps,50
+45,18.75,3,High,6.3,Vegetarian,48,3,Bloating,48
+45,18.75,3,High,6.3,Vegetarian,46,7,Cramps,46
+45,18.75,3,High,6.3,Vegetarian,25,5,Headache,25
+45,18.75,3,High,6.3,Vegetarian,26,4,Fatigue,26
+45,18.75,3,High,6.3,Vegetarian,46,6,Bloating,46
+45,18.75,3,High,6.3,Vegetarian,41,7,Mood Swings,41
+45,18.75,3,High,6.3,Vegetarian,38,4,Headache,38
+19,26.48,1,Low,6.9,Low Carb,44,4,Headache,44
+19,26.48,1,Low,6.9,Low Carb,27,4,Fatigue,27
+19,26.48,1,Low,6.9,Low Carb,31,5,Bloating,31
+19,26.48,1,Low,6.9,Low Carb,32,6,Bloating,32
+19,26.48,1,Low,6.9,Low Carb,46,5,Cramps,46
+19,26.48,1,Low,6.9,Low Carb,45,6,Fatigue,45
+19,26.48,1,Low,6.9,Low Carb,45,6,Mood Swings,45
+19,26.48,1,Low,6.9,Low Carb,41,3,Fatigue,41
+27,26.97,5,High,7.3,Low Carb,32,6,Mood Swings,32
+27,26.97,5,High,7.3,Low Carb,32,3,Cramps,32
+27,26.97,5,High,7.3,Low Carb,44,6,Headache,44
+27,26.97,5,High,7.3,Low Carb,50,3,Cramps,50
+27,26.97,5,High,7.3,Low Carb,42,7,Fatigue,42
+27,26.97,5,High,7.3,Low Carb,25,6,Fatigue,25
+27,26.97,5,High,7.3,Low Carb,44,4,Cramps,44
+27,26.97,5,High,7.3,Low Carb,35,5,Headache,35
+27,26.97,5,High,7.3,Low Carb,50,5,Cramps,50
+27,26.97,5,High,7.3,Low Carb,43,5,Cramps,43
+27,26.97,5,High,7.3,Low Carb,49,7,Bloating,49
+27,26.97,5,High,7.3,Low Carb,37,6,Cramps,37
+38,21.29,2,High,5.2,Balanced,30,4,Bloating,30
+38,21.29,2,High,5.2,Balanced,42,3,Fatigue,42
+38,21.29,2,High,5.2,Balanced,31,7,Bloating,31
+38,21.29,2,High,5.2,Balanced,50,4,Bloating,50
+38,21.29,2,High,5.2,Balanced,40,7,Mood Swings,40
+38,21.29,2,High,5.2,Balanced,42,5,Cramps,42
+38,21.29,2,High,5.2,Balanced,35,5,Fatigue,35
+38,21.29,2,High,5.2,Balanced,29,3,Fatigue,29
+38,21.29,2,High,5.2,Balanced,33,3,Bloating,33
+38,21.29,2,High,5.2,Balanced,48,5,Headache,48
+38,21.29,2,High,5.2,Balanced,32,7,Mood Swings,32
+37,21.17,1,High,6.2,Balanced,38,3,Bloating,38
+37,21.17,1,High,6.2,Balanced,40,7,Fatigue,40
+37,21.17,1,High,6.2,Balanced,28,3,Fatigue,28
+37,21.17,1,High,6.2,Balanced,27,5,Fatigue,27
+37,21.17,1,High,6.2,Balanced,37,7,Bloating,37
+37,21.17,1,High,6.2,Balanced,35,7,Bloating,35
+37,21.17,1,High,6.2,Balanced,28,3,Cramps,28
+37,21.17,1,High,6.2,Balanced,42,4,Mood Swings,42
+37,21.17,1,High,6.2,Balanced,43,7,Headache,43
+37,21.17,1,High,6.2,Balanced,46,3,Mood Swings,46
+37,21.17,1,High,6.2,Balanced,26,6,Headache,26
+25,21.78,3,Moderate,5.3,Vegetarian,26,6,Cramps,26
+25,21.78,3,Moderate,5.3,Vegetarian,50,4,Bloating,50
+25,21.78,3,Moderate,5.3,Vegetarian,31,5,Headache,31
+25,21.78,3,Moderate,5.3,Vegetarian,33,6,Fatigue,33
+25,21.78,3,Moderate,5.3,Vegetarian,45,3,Bloating,45
+25,21.78,3,Moderate,5.3,Vegetarian,46,4,Cramps,46
+25,21.78,3,Moderate,5.3,Vegetarian,26,3,Cramps,26
+25,21.78,3,Moderate,5.3,Vegetarian,49,5,Headache,49
+44,26.71,2,High,8.5,Vegetarian,28,4,Mood Swings,28
+44,26.71,2,High,8.5,Vegetarian,38,3,Mood Swings,38
+44,26.71,2,High,8.5,Vegetarian,39,6,Fatigue,39
+44,26.71,2,High,8.5,Vegetarian,41,4,Bloating,41
+44,26.71,2,High,8.5,Vegetarian,35,3,Headache,35
+44,26.71,2,High,8.5,Vegetarian,29,7,Cramps,29
+44,26.71,2,High,8.5,Vegetarian,41,5,Cramps,41
+44,26.71,2,High,8.5,Vegetarian,40,6,Mood Swings,40
+32,23.77,2,Low,5.3,Vegetarian,36,3,Headache,36
+32,23.77,2,Low,5.3,Vegetarian,39,6,Fatigue,39
+32,23.77,2,Low,5.3,Vegetarian,25,4,Bloating,25
+32,23.77,2,Low,5.3,Vegetarian,32,3,Cramps,32
+32,23.77,2,Low,5.3,Vegetarian,40,4,Cramps,40
+32,23.77,2,Low,5.3,Vegetarian,38,4,Fatigue,38
+32,23.77,2,Low,5.3,Vegetarian,40,6,Mood Swings,40
+32,23.77,2,Low,5.3,Vegetarian,36,6,Headache,36
+32,23.77,2,Low,5.3,Vegetarian,49,5,Cramps,49
+32,23.77,2,Low,5.3,Vegetarian,25,4,Bloating,25
+32,23.77,2,Low,5.3,Vegetarian,48,7,Bloating,48
+29,20.49,5,Low,6.9,Vegetarian,49,6,Bloating,49
+29,20.49,5,Low,6.9,Vegetarian,42,3,Headache,42
+29,20.49,5,Low,6.9,Vegetarian,43,3,Headache,43
+29,20.49,5,Low,6.9,Vegetarian,28,5,Headache,28
+29,20.49,5,Low,6.9,Vegetarian,41,4,Cramps,41
+29,20.49,5,Low,6.9,Vegetarian,35,4,Headache,35
+31,21.47,1,High,6.2,Vegetarian,43,4,Fatigue,43
+31,21.47,1,High,6.2,Vegetarian,31,7,Mood Swings,31
+31,21.47,1,High,6.2,Vegetarian,46,4,Headache,46
+31,21.47,1,High,6.2,Vegetarian,46,4,Headache,46
+31,21.47,1,High,6.2,Vegetarian,25,7,Fatigue,25
+31,21.47,1,High,6.2,Vegetarian,45,6,Cramps,45
+44,23.41,4,Low,7.8,Balanced,39,4,Mood Swings,39
+44,23.41,4,Low,7.8,Balanced,49,4,Fatigue,49
+44,23.41,4,Low,7.8,Balanced,30,5,Bloating,30
+44,23.41,4,Low,7.8,Balanced,34,4,Mood Swings,34
+44,23.41,4,Low,7.8,Balanced,40,4,Headache,40
+44,23.41,4,Low,7.8,Balanced,33,6,Fatigue,33
+44,23.41,4,Low,7.8,Balanced,26,6,Headache,26
+44,23.41,4,Low,7.8,Balanced,42,3,Headache,42
+44,23.41,4,Low,7.8,Balanced,34,7,Fatigue,34
+44,23.41,4,Low,7.8,Balanced,39,6,Bloating,39
+44,23.41,4,Low,7.8,Balanced,39,3,Mood Swings,39
+45,18.72,4,Low,5.6,Low Carb,31,6,Cramps,31
+45,18.72,4,Low,5.6,Low Carb,42,5,Mood Swings,42
+45,18.72,4,Low,5.6,Low Carb,31,4,Headache,31
+45,18.72,4,Low,5.6,Low Carb,48,4,Cramps,48
+45,18.72,4,Low,5.6,Low Carb,32,4,Fatigue,32
+45,18.72,4,Low,5.6,Low Carb,29,6,Headache,29
+45,18.72,4,Low,5.6,Low Carb,29,3,Cramps,29
+45,18.72,4,Low,5.6,Low Carb,26,7,Mood Swings,26
+45,18.72,4,Low,5.6,Low Carb,39,6,Mood Swings,39
+45,18.72,4,Low,5.6,Low Carb,48,7,Mood Swings,48
+23,18.59,3,Moderate,5.4,High Sugar,40,3,Headache,40
+23,18.59,3,Moderate,5.4,High Sugar,43,3,Headache,43
+23,18.59,3,Moderate,5.4,High Sugar,42,4,Bloating,42
+23,18.59,3,Moderate,5.4,High Sugar,42,4,Mood Swings,42
+23,18.59,3,Moderate,5.4,High Sugar,37,5,Bloating,37
+23,18.59,3,Moderate,5.4,High Sugar,33,6,Bloating,33
+18,27.02,2,High,8.8,Low Carb,45,3,Headache,45
+18,27.02,2,High,8.8,Low Carb,29,6,Bloating,29
+18,27.02,2,High,8.8,Low Carb,37,3,Bloating,37
+18,27.02,2,High,8.8,Low Carb,45,6,Bloating,45
+18,27.02,2,High,8.8,Low Carb,35,4,Bloating,35
+18,27.02,2,High,8.8,Low Carb,38,6,Cramps,38
+18,27.02,2,High,8.8,Low Carb,43,6,Bloating,43
+18,27.02,2,High,8.8,Low Carb,34,7,Bloating,34
+18,27.02,2,High,8.8,Low Carb,42,3,Fatigue,42
+18,27.02,2,High,8.8,Low Carb,34,5,Fatigue,34
+33,26.62,5,Low,5.4,Balanced,49,4,Headache,49
+33,26.62,5,Low,5.4,Balanced,41,6,Cramps,41
+33,26.62,5,Low,5.4,Balanced,42,5,Cramps,42
+33,26.62,5,Low,5.4,Balanced,30,7,Fatigue,30
+33,26.62,5,Low,5.4,Balanced,35,4,Bloating,35
+33,26.62,5,Low,5.4,Balanced,37,5,Bloating,37
+33,26.62,5,Low,5.4,Balanced,26,6,Bloating,26
+33,26.62,5,Low,5.4,Balanced,40,3,Fatigue,40
+33,26.62,5,Low,5.4,Balanced,39,6,Mood Swings,39
+33,26.62,5,Low,5.4,Balanced,33,5,Cramps,33
+33,26.62,5,Low,5.4,Balanced,38,6,Mood Swings,38
+33,26.62,5,Low,5.4,Balanced,28,4,Cramps,28
+24,21.08,3,High,7.5,Balanced,48,7,Mood Swings,48
+24,21.08,3,High,7.5,Balanced,47,3,Fatigue,47
+24,21.08,3,High,7.5,Balanced,32,7,Cramps,32
+24,21.08,3,High,7.5,Balanced,27,4,Bloating,27
+24,21.08,3,High,7.5,Balanced,25,7,Mood Swings,25
+24,21.08,3,High,7.5,Balanced,26,6,Bloating,26
+24,21.08,3,High,7.5,Balanced,49,4,Bloating,49
+24,21.08,3,High,7.5,Balanced,26,3,Fatigue,26
+24,21.08,3,High,7.5,Balanced,34,5,Fatigue,34
+24,21.08,3,High,7.5,Balanced,42,6,Cramps,42
+28,26.91,4,Moderate,7.8,High Sugar,38,7,Mood Swings,38
+28,26.91,4,Moderate,7.8,High Sugar,46,3,Headache,46
+28,26.91,4,Moderate,7.8,High Sugar,40,5,Fatigue,40
+28,26.91,4,Moderate,7.8,High Sugar,50,5,Fatigue,50
+28,26.91,4,Moderate,7.8,High Sugar,36,6,Mood Swings,36
+28,26.91,4,Moderate,7.8,High Sugar,45,6,Fatigue,45
+26,21.85,1,Moderate,7.1,High Sugar,50,3,Mood Swings,50
+26,21.85,1,Moderate,7.1,High Sugar,42,6,Cramps,42
+26,21.85,1,Moderate,7.1,High Sugar,33,7,Mood Swings,33
+26,21.85,1,Moderate,7.1,High Sugar,33,3,Headache,33
+26,21.85,1,Moderate,7.1,High Sugar,30,5,Cramps,30
+26,21.85,1,Moderate,7.1,High Sugar,49,5,Cramps,49
+26,21.85,1,Moderate,7.1,High Sugar,32,5,Mood Swings,32
+26,21.85,1,Moderate,7.1,High Sugar,33,7,Headache,33
+26,21.85,1,Moderate,7.1,High Sugar,48,6,Headache,48
+26,21.85,1,Moderate,7.1,High Sugar,28,7,Cramps,28
+26,21.85,1,Moderate,7.1,High Sugar,30,5,Fatigue,30
+21,23.7,4,Moderate,6.6,Vegetarian,30,3,Headache,30
+21,23.7,4,Moderate,6.6,Vegetarian,27,6,Bloating,27
+21,23.7,4,Moderate,6.6,Vegetarian,27,6,Mood Swings,27
+21,23.7,4,Moderate,6.6,Vegetarian,25,3,Headache,25
+21,23.7,4,Moderate,6.6,Vegetarian,43,6,Cramps,43
+21,23.7,4,Moderate,6.6,Vegetarian,32,4,Headache,32
+21,23.7,4,Moderate,6.6,Vegetarian,44,3,Fatigue,44
+21,23.7,4,Moderate,6.6,Vegetarian,28,5,Headache,28
+25,23.71,4,Moderate,5.3,High Sugar,26,5,Cramps,26
+25,23.71,4,Moderate,5.3,High Sugar,31,7,Bloating,31
+25,23.71,4,Moderate,5.3,High Sugar,40,6,Mood Swings,40
+25,23.71,4,Moderate,5.3,High Sugar,36,4,Bloating,36
+25,23.71,4,Moderate,5.3,High Sugar,48,6,Headache,48
+25,23.71,4,Moderate,5.3,High Sugar,50,4,Bloating,50
+25,23.71,4,Moderate,5.3,High Sugar,33,5,Fatigue,33
+25,23.71,4,Moderate,5.3,High Sugar,44,5,Headache,44
+25,23.71,4,Moderate,5.3,High Sugar,50,6,Cramps,50
+25,23.71,4,Moderate,5.3,High Sugar,33,5,Headache,33
+25,19.4,5,High,7.2,High Sugar,34,7,Headache,34
+25,19.4,5,High,7.2,High Sugar,37,6,Mood Swings,37
+25,19.4,5,High,7.2,High Sugar,43,5,Fatigue,43
+25,19.4,5,High,7.2,High Sugar,39,4,Mood Swings,39
+25,19.4,5,High,7.2,High Sugar,43,6,Headache,43
+25,19.4,5,High,7.2,High Sugar,38,6,Cramps,38
+25,19.4,5,High,7.2,High Sugar,27,5,Cramps,27
+42,25.93,2,High,6.5,Low Carb,47,5,Bloating,47
+42,25.93,2,High,6.5,Low Carb,34,7,Bloating,34
+42,25.93,2,High,6.5,Low Carb,30,7,Headache,30
+42,25.93,2,High,6.5,Low Carb,26,4,Fatigue,26
+42,25.93,2,High,6.5,Low Carb,40,6,Bloating,40
+42,25.93,2,High,6.5,Low Carb,36,4,Fatigue,36
+42,25.93,2,High,6.5,Low Carb,50,4,Fatigue,50
+42,25.93,2,High,6.5,Low Carb,26,7,Cramps,26
+42,25.93,2,High,6.5,Low Carb,42,3,Bloating,42
+42,25.93,2,High,6.5,Low Carb,46,5,Bloating,46
+35,24.64,3,Low,5.4,Vegetarian,26,3,Headache,26
+35,24.64,3,Low,5.4,Vegetarian,30,7,Headache,30
+35,24.64,3,Low,5.4,Vegetarian,42,7,Cramps,42
+35,24.64,3,Low,5.4,Vegetarian,35,6,Headache,35
+35,24.64,3,Low,5.4,Vegetarian,34,7,Bloating,34
+35,24.64,3,Low,5.4,Vegetarian,25,4,Cramps,25
+35,24.64,3,Low,5.4,Vegetarian,43,6,Mood Swings,43
+35,24.64,3,Low,5.4,Vegetarian,34,3,Mood Swings,34
+35,24.64,3,Low,5.4,Vegetarian,30,3,Fatigue,30
+35,24.64,3,Low,5.4,Vegetarian,43,7,Cramps,43
+35,24.64,3,Low,5.4,Vegetarian,42,3,Bloating,42
+35,24.64,3,Low,5.4,Vegetarian,50,3,Bloating,50
+38,28.53,1,Low,8.3,Low Carb,47,4,Fatigue,47
+38,28.53,1,Low,8.3,Low Carb,26,4,Bloating,26
+38,28.53,1,Low,8.3,Low Carb,35,5,Headache,35
+38,28.53,1,Low,8.3,Low Carb,35,4,Headache,35
+38,28.53,1,Low,8.3,Low Carb,45,3,Fatigue,45
+38,28.53,1,Low,8.3,Low Carb,34,3,Cramps,34
+35,21.11,4,High,7.0,High Sugar,31,4,Headache,31
+35,21.11,4,High,7.0,High Sugar,36,5,Bloating,36
+35,21.11,4,High,7.0,High Sugar,43,3,Fatigue,43
+35,21.11,4,High,7.0,High Sugar,48,6,Headache,48
+35,21.11,4,High,7.0,High Sugar,47,3,Headache,47
+35,21.11,4,High,7.0,High Sugar,28,5,Bloating,28
+35,21.11,4,High,7.0,High Sugar,32,6,Bloating,32
+35,21.11,4,High,7.0,High Sugar,41,7,Bloating,41
+35,21.11,4,High,7.0,High Sugar,40,5,Headache,40
+35,21.11,4,High,7.0,High Sugar,37,3,Bloating,37
+26,29.35,5,High,7.5,Low Carb,29,6,Bloating,29
+26,29.35,5,High,7.5,Low Carb,30,5,Fatigue,30
+26,29.35,5,High,7.5,Low Carb,35,4,Fatigue,35
+26,29.35,5,High,7.5,Low Carb,48,5,Bloating,48
+26,29.35,5,High,7.5,Low Carb,38,3,Bloating,38
+26,29.35,5,High,7.5,Low Carb,49,7,Cramps,49
+26,29.35,5,High,7.5,Low Carb,42,3,Bloating,42
+26,29.35,5,High,7.5,Low Carb,41,3,Bloating,41
+26,29.35,5,High,7.5,Low Carb,37,7,Mood Swings,37
+26,29.35,5,High,7.5,Low Carb,48,5,Bloating,48
+26,29.35,5,High,7.5,Low Carb,46,7,Headache,46
+43,22.23,1,Moderate,6.3,High Sugar,43,6,Headache,43
+43,22.23,1,Moderate,6.3,High Sugar,27,5,Bloating,27
+43,22.23,1,Moderate,6.3,High Sugar,44,6,Fatigue,44
+43,22.23,1,Moderate,6.3,High Sugar,36,5,Bloating,36
+43,22.23,1,Moderate,6.3,High Sugar,38,5,Cramps,38
+43,22.23,1,Moderate,6.3,High Sugar,45,6,Cramps,45
+26,25.25,1,High,7.4,Balanced,36,7,Mood Swings,36
+26,25.25,1,High,7.4,Balanced,45,5,Fatigue,45
+26,25.25,1,High,7.4,Balanced,32,6,Headache,32
+26,25.25,1,High,7.4,Balanced,34,3,Bloating,34
+26,25.25,1,High,7.4,Balanced,28,3,Cramps,28
+26,25.25,1,High,7.4,Balanced,48,4,Cramps,48
+26,25.25,1,High,7.4,Balanced,50,3,Headache,50
+26,25.25,1,High,7.4,Balanced,40,4,Headache,40
+26,25.25,1,High,7.4,Balanced,46,4,Fatigue,46
+31,27.99,4,Moderate,7.2,Balanced,31,5,Mood Swings,31
+31,27.99,4,Moderate,7.2,Balanced,49,3,Headache,49
+31,27.99,4,Moderate,7.2,Balanced,50,7,Cramps,50
+31,27.99,4,Moderate,7.2,Balanced,39,7,Mood Swings,39
+31,27.99,4,Moderate,7.2,Balanced,48,6,Cramps,48
+31,27.99,4,Moderate,7.2,Balanced,25,4,Bloating,25
+31,27.99,4,Moderate,7.2,Balanced,48,4,Bloating,48
+31,27.99,4,Moderate,7.2,Balanced,26,6,Bloating,26
+31,27.99,4,Moderate,7.2,Balanced,38,3,Bloating,38
+31,27.99,4,Moderate,7.2,Balanced,31,6,Mood Swings,31
+31,27.99,4,Moderate,7.2,Balanced,41,4,Headache,41
+31,27.99,4,Moderate,7.2,Balanced,33,7,Mood Swings,33
+31,18.83,4,Low,7.6,Vegetarian,40,7,Mood Swings,40
+31,18.83,4,Low,7.6,Vegetarian,33,7,Bloating,33
+31,18.83,4,Low,7.6,Vegetarian,32,3,Bloating,32
+31,18.83,4,Low,7.6,Vegetarian,32,7,Cramps,32
+31,18.83,4,Low,7.6,Vegetarian,26,4,Cramps,26
+31,18.83,4,Low,7.6,Vegetarian,34,4,Bloating,34
+31,18.83,4,Low,7.6,Vegetarian,25,6,Fatigue,25
+31,18.83,4,Low,7.6,Vegetarian,49,4,Mood Swings,49
+31,18.83,4,Low,7.6,Vegetarian,29,6,Fatigue,29
+31,18.83,4,Low,7.6,Vegetarian,49,5,Bloating,49
+31,18.83,4,Low,7.6,Vegetarian,46,5,Fatigue,46
+31,18.83,4,Low,7.6,Vegetarian,45,7,Cramps,45
+39,27.5,4,High,6.1,Balanced,33,5,Bloating,33
+39,27.5,4,High,6.1,Balanced,32,5,Fatigue,32
+39,27.5,4,High,6.1,Balanced,45,7,Mood Swings,45
+39,27.5,4,High,6.1,Balanced,40,5,Headache,40
+39,27.5,4,High,6.1,Balanced,30,7,Mood Swings,30
+39,27.5,4,High,6.1,Balanced,41,5,Fatigue,41
+39,27.5,4,High,6.1,Balanced,35,5,Fatigue,35
+39,27.5,4,High,6.1,Balanced,47,5,Headache,47
+39,26.58,3,Low,8.0,High Sugar,36,4,Fatigue,36
+39,26.58,3,Low,8.0,High Sugar,47,5,Mood Swings,47
+39,26.58,3,Low,8.0,High Sugar,48,5,Bloating,48
+39,26.58,3,Low,8.0,High Sugar,31,7,Fatigue,31
+39,26.58,3,Low,8.0,High Sugar,49,4,Mood Swings,49
+39,26.58,3,Low,8.0,High Sugar,45,7,Headache,45
+39,26.58,3,Low,8.0,High Sugar,42,7,Headache,42
+39,26.58,3,Low,8.0,High Sugar,27,7,Bloating,27
+39,26.58,3,Low,8.0,High Sugar,39,6,Fatigue,39
+30,21.02,1,Moderate,8.8,High Sugar,35,5,Cramps,35
+30,21.02,1,Moderate,8.8,High Sugar,34,5,Cramps,34
+30,21.02,1,Moderate,8.8,High Sugar,34,7,Headache,34
+30,21.02,1,Moderate,8.8,High Sugar,42,6,Headache,42
+30,21.02,1,Moderate,8.8,High Sugar,35,3,Fatigue,35
+30,21.02,1,Moderate,8.8,High Sugar,40,3,Headache,40
+30,21.02,1,Moderate,8.8,High Sugar,49,5,Mood Swings,49
+39,24.38,5,Moderate,7.5,High Sugar,38,4,Headache,38
+39,24.38,5,Moderate,7.5,High Sugar,48,5,Fatigue,48
+39,24.38,5,Moderate,7.5,High Sugar,36,5,Cramps,36
+39,24.38,5,Moderate,7.5,High Sugar,25,5,Mood Swings,25
+39,24.38,5,Moderate,7.5,High Sugar,33,3,Bloating,33
+39,24.38,5,Moderate,7.5,High Sugar,30,4,Mood Swings,30
+39,24.38,5,Moderate,7.5,High Sugar,31,4,Cramps,31
+39,24.38,5,Moderate,7.5,High Sugar,44,6,Fatigue,44
+39,24.38,5,Moderate,7.5,High Sugar,33,4,Cramps,33
+39,24.38,5,Moderate,7.5,High Sugar,42,5,Fatigue,42
+33,23.15,1,Low,5.6,Vegetarian,25,3,Headache,25
+33,23.15,1,Low,5.6,Vegetarian,32,7,Cramps,32
+33,23.15,1,Low,5.6,Vegetarian,29,6,Cramps,29
+33,23.15,1,Low,5.6,Vegetarian,30,4,Fatigue,30
+33,23.15,1,Low,5.6,Vegetarian,43,7,Bloating,43
+33,23.15,1,Low,5.6,Vegetarian,49,5,Cramps,49
+40,20.16,4,High,5.2,Low Carb,36,6,Mood Swings,36
+40,20.16,4,High,5.2,Low Carb,46,5,Bloating,46
+40,20.16,4,High,5.2,Low Carb,25,4,Cramps,25
+40,20.16,4,High,5.2,Low Carb,28,4,Cramps,28
+40,20.16,4,High,5.2,Low Carb,37,5,Cramps,37
+40,20.16,4,High,5.2,Low Carb,35,7,Mood Swings,35
+40,20.16,4,High,5.2,Low Carb,37,4,Fatigue,37
+21,23.94,3,Moderate,7.7,Balanced,49,4,Headache,49
+21,23.94,3,Moderate,7.7,Balanced,29,7,Cramps,29
+21,23.94,3,Moderate,7.7,Balanced,25,7,Cramps,25
+21,23.94,3,Moderate,7.7,Balanced,46,4,Cramps,46
+21,23.94,3,Moderate,7.7,Balanced,46,7,Fatigue,46
+21,23.94,3,Moderate,7.7,Balanced,47,6,Fatigue,47
+21,23.94,3,Moderate,7.7,Balanced,29,5,Bloating,29
+21,23.94,3,Moderate,7.7,Balanced,27,4,Headache,27
+21,23.94,3,Moderate,7.7,Balanced,31,5,Headache,31
+21,23.94,3,Moderate,7.7,Balanced,48,4,Cramps,48
+22,24.1,2,High,7.2,Low Carb,28,3,Mood Swings,28
+22,24.1,2,High,7.2,Low Carb,42,4,Headache,42
+22,24.1,2,High,7.2,Low Carb,39,7,Bloating,39
+22,24.1,2,High,7.2,Low Carb,49,7,Headache,49
+22,24.1,2,High,7.2,Low Carb,40,5,Cramps,40
+22,24.1,2,High,7.2,Low Carb,42,3,Mood Swings,42
+22,24.1,2,High,7.2,Low Carb,25,5,Fatigue,25
+41,29.09,4,Moderate,5.9,Vegetarian,39,7,Bloating,39
+41,29.09,4,Moderate,5.9,Vegetarian,25,5,Bloating,25
+41,29.09,4,Moderate,5.9,Vegetarian,31,6,Bloating,31
+41,29.09,4,Moderate,5.9,Vegetarian,36,5,Fatigue,36
+41,29.09,4,Moderate,5.9,Vegetarian,39,4,Fatigue,39
+41,29.09,4,Moderate,5.9,Vegetarian,33,7,Bloating,33
+41,29.09,4,Moderate,5.9,Vegetarian,37,4,Cramps,37
+41,29.09,4,Moderate,5.9,Vegetarian,27,6,Headache,27
+20,28.42,2,Moderate,5.4,Vegetarian,40,7,Fatigue,40
+20,28.42,2,Moderate,5.4,Vegetarian,35,7,Fatigue,35
+20,28.42,2,Moderate,5.4,Vegetarian,42,7,Cramps,42
+20,28.42,2,Moderate,5.4,Vegetarian,25,3,Headache,25
+20,28.42,2,Moderate,5.4,Vegetarian,32,7,Cramps,32
+20,28.42,2,Moderate,5.4,Vegetarian,49,4,Mood Swings,49
+20,28.42,2,Moderate,5.4,Vegetarian,42,3,Mood Swings,42
+20,28.42,2,Moderate,5.4,Vegetarian,44,7,Mood Swings,44
+20,28.42,2,Moderate,5.4,Vegetarian,45,3,Bloating,45
+20,28.42,2,Moderate,5.4,Vegetarian,40,3,Fatigue,40
+20,28.42,2,Moderate,5.4,Vegetarian,32,7,Cramps,32
+25,20.02,2,Moderate,8.7,Balanced,44,5,Mood Swings,44
+25,20.02,2,Moderate,8.7,Balanced,36,4,Bloating,36
+25,20.02,2,Moderate,8.7,Balanced,28,7,Mood Swings,28
+25,20.02,2,Moderate,8.7,Balanced,41,5,Cramps,41
+25,20.02,2,Moderate,8.7,Balanced,33,7,Fatigue,33
+25,20.02,2,Moderate,8.7,Balanced,26,4,Headache,26
+44,20.0,4,High,8.9,Balanced,36,5,Bloating,36
+44,20.0,4,High,8.9,Balanced,34,7,Bloating,34
+44,20.0,4,High,8.9,Balanced,27,7,Bloating,27
+44,20.0,4,High,8.9,Balanced,30,7,Fatigue,30
+44,20.0,4,High,8.9,Balanced,25,5,Fatigue,25
+44,20.0,4,High,8.9,Balanced,32,3,Headache,32
+44,20.0,4,High,8.9,Balanced,41,3,Headache,41
+44,20.0,4,High,8.9,Balanced,30,7,Fatigue,30
+44,20.0,4,High,8.9,Balanced,45,3,Bloating,45
+31,21.93,1,Low,8.8,Balanced,38,3,Bloating,38
+31,21.93,1,Low,8.8,Balanced,39,3,Fatigue,39
+31,21.93,1,Low,8.8,Balanced,36,6,Mood Swings,36
+31,21.93,1,Low,8.8,Balanced,39,6,Cramps,39
+31,21.93,1,Low,8.8,Balanced,47,5,Headache,47
+31,21.93,1,Low,8.8,Balanced,30,5,Fatigue,30
+31,21.93,1,Low,8.8,Balanced,37,3,Headache,37
+34,28.77,4,Moderate,8.2,Vegetarian,49,6,Headache,49
+34,28.77,4,Moderate,8.2,Vegetarian,35,5,Headache,35
+34,28.77,4,Moderate,8.2,Vegetarian,41,5,Mood Swings,41
+34,28.77,4,Moderate,8.2,Vegetarian,39,5,Fatigue,39
+34,28.77,4,Moderate,8.2,Vegetarian,25,3,Mood Swings,25
+34,28.77,4,Moderate,8.2,Vegetarian,45,3,Headache,45
+34,28.77,4,Moderate,8.2,Vegetarian,29,5,Bloating,29
+34,28.77,4,Moderate,8.2,Vegetarian,28,4,Fatigue,28
+34,28.77,4,Moderate,8.2,Vegetarian,39,6,Fatigue,39
+34,28.77,4,Moderate,8.2,Vegetarian,40,6,Headache,40
+34,28.77,4,Moderate,8.2,Vegetarian,40,6,Bloating,40
+34,23.23,5,High,6.2,Vegetarian,48,5,Fatigue,48
+34,23.23,5,High,6.2,Vegetarian,35,3,Mood Swings,35
+34,23.23,5,High,6.2,Vegetarian,27,7,Cramps,27
+34,23.23,5,High,6.2,Vegetarian,42,5,Mood Swings,42
+34,23.23,5,High,6.2,Vegetarian,50,5,Fatigue,50
+34,23.23,5,High,6.2,Vegetarian,45,4,Bloating,45
+34,23.23,5,High,6.2,Vegetarian,47,3,Headache,47
+38,23.97,3,High,5.4,Balanced,34,5,Mood Swings,34
+38,23.97,3,High,5.4,Balanced,37,3,Mood Swings,37
+38,23.97,3,High,5.4,Balanced,40,4,Bloating,40
+38,23.97,3,High,5.4,Balanced,35,6,Cramps,35
+38,23.97,3,High,5.4,Balanced,50,6,Mood Swings,50
+38,23.97,3,High,5.4,Balanced,26,7,Cramps,26
+45,27.1,1,Moderate,8.7,Vegetarian,27,4,Headache,27
+45,27.1,1,Moderate,8.7,Vegetarian,35,5,Cramps,35
+45,27.1,1,Moderate,8.7,Vegetarian,40,5,Mood Swings,40
+45,27.1,1,Moderate,8.7,Vegetarian,32,5,Mood Swings,32
+45,27.1,1,Moderate,8.7,Vegetarian,42,3,Headache,42
+45,27.1,1,Moderate,8.7,Vegetarian,27,6,Cramps,27
+45,27.1,1,Moderate,8.7,Vegetarian,31,5,Headache,31
+45,27.1,1,Moderate,8.7,Vegetarian,31,6,Cramps,31
+45,27.1,1,Moderate,8.7,Vegetarian,34,6,Cramps,34
+34,25.42,4,High,8.8,Vegetarian,50,6,Bloating,50
+34,25.42,4,High,8.8,Vegetarian,45,6,Headache,45
+34,25.42,4,High,8.8,Vegetarian,27,3,Fatigue,27
+34,25.42,4,High,8.8,Vegetarian,32,4,Mood Swings,32
+34,25.42,4,High,8.8,Vegetarian,26,7,Mood Swings,26
+34,25.42,4,High,8.8,Vegetarian,50,5,Headache,50
+34,25.42,4,High,8.8,Vegetarian,34,4,Fatigue,34
+34,25.42,4,High,8.8,Vegetarian,42,7,Fatigue,42
+34,25.42,4,High,8.8,Vegetarian,50,4,Mood Swings,50
+34,25.42,4,High,8.8,Vegetarian,43,7,Headache,43
+34,25.42,4,High,8.8,Vegetarian,48,7,Mood Swings,48
+34,25.42,4,High,8.8,Vegetarian,34,5,Bloating,34
+27,21.79,4,High,5.6,Balanced,45,7,Cramps,45
+27,21.79,4,High,5.6,Balanced,45,7,Cramps,45
+27,21.79,4,High,5.6,Balanced,38,7,Headache,38
+27,21.79,4,High,5.6,Balanced,39,3,Mood Swings,39
+27,21.79,4,High,5.6,Balanced,47,5,Cramps,47
+27,21.79,4,High,5.6,Balanced,47,7,Fatigue,47
+27,21.79,4,High,5.6,Balanced,38,5,Bloating,38
+27,21.79,4,High,5.6,Balanced,32,7,Mood Swings,32
+27,21.79,4,High,5.6,Balanced,43,4,Cramps,43
+27,21.79,4,High,5.6,Balanced,44,6,Headache,44
+27,21.79,4,High,5.6,Balanced,44,7,Bloating,44
+40,27.42,1,Moderate,7.8,Balanced,49,6,Headache,49
+40,27.42,1,Moderate,7.8,Balanced,48,6,Cramps,48
+40,27.42,1,Moderate,7.8,Balanced,28,4,Cramps,28
+40,27.42,1,Moderate,7.8,Balanced,43,7,Mood Swings,43
+40,27.42,1,Moderate,7.8,Balanced,34,6,Cramps,34
+40,27.42,1,Moderate,7.8,Balanced,48,5,Bloating,48
+40,27.42,1,Moderate,7.8,Balanced,47,6,Cramps,47
+40,27.42,1,Moderate,7.8,Balanced,47,6,Bloating,47
+40,27.42,1,Moderate,7.8,Balanced,41,7,Bloating,41
+40,27.42,1,Moderate,7.8,Balanced,32,7,Mood Swings,32
+28,22.67,4,Low,8.8,Balanced,40,3,Mood Swings,40
+28,22.67,4,Low,8.8,Balanced,50,6,Headache,50
+28,22.67,4,Low,8.8,Balanced,26,3,Fatigue,26
+28,22.67,4,Low,8.8,Balanced,31,6,Headache,31
+28,22.67,4,Low,8.8,Balanced,44,7,Bloating,44
+28,22.67,4,Low,8.8,Balanced,39,3,Headache,39
+28,22.67,4,Low,8.8,Balanced,32,3,Fatigue,32
+28,22.67,4,Low,8.8,Balanced,39,5,Cramps,39
+28,22.67,4,Low,8.8,Balanced,43,7,Bloating,43
+37,29.26,3,Low,7.5,Balanced,48,3,Fatigue,48
+37,29.26,3,Low,7.5,Balanced,44,7,Bloating,44
+37,29.26,3,Low,7.5,Balanced,35,5,Fatigue,35
+37,29.26,3,Low,7.5,Balanced,26,4,Mood Swings,26
+37,29.26,3,Low,7.5,Balanced,48,4,Fatigue,48
+37,29.26,3,Low,7.5,Balanced,31,5,Fatigue,31
+37,29.26,3,Low,7.5,Balanced,34,4,Cramps,34
+37,29.26,3,Low,7.5,Balanced,26,6,Headache,26
+37,29.26,3,Low,7.5,Balanced,40,5,Mood Swings,40
+37,29.26,3,Low,7.5,Balanced,46,5,Cramps,46
+37,29.26,3,Low,7.5,Balanced,50,3,Bloating,50
+22,20.27,1,High,9.0,High Sugar,40,3,Headache,40
+22,20.27,1,High,9.0,High Sugar,34,5,Cramps,34
+22,20.27,1,High,9.0,High Sugar,38,7,Cramps,38
+22,20.27,1,High,9.0,High Sugar,32,5,Headache,32
+22,20.27,1,High,9.0,High Sugar,50,4,Cramps,50
+22,20.27,1,High,9.0,High Sugar,32,6,Mood Swings,32
+22,20.27,1,High,9.0,High Sugar,30,6,Headache,30
+22,20.27,1,High,9.0,High Sugar,47,3,Mood Swings,47
+22,20.27,1,High,9.0,High Sugar,36,7,Mood Swings,36
+22,20.27,1,High,9.0,High Sugar,27,6,Bloating,27
+35,26.52,3,High,8.4,Vegetarian,37,7,Fatigue,37
+35,26.52,3,High,8.4,Vegetarian,48,6,Fatigue,48
+35,26.52,3,High,8.4,Vegetarian,44,3,Cramps,44
+35,26.52,3,High,8.4,Vegetarian,50,7,Mood Swings,50
+35,26.52,3,High,8.4,Vegetarian,44,6,Bloating,44
+35,26.52,3,High,8.4,Vegetarian,28,4,Headache,28
+35,26.52,3,High,8.4,Vegetarian,50,4,Bloating,50
+35,26.52,3,High,8.4,Vegetarian,25,3,Bloating,25
+35,26.52,3,High,8.4,Vegetarian,39,3,Cramps,39
+35,26.52,3,High,8.4,Vegetarian,29,3,Cramps,29
+36,26.25,5,Moderate,6.5,Low Carb,45,6,Mood Swings,45
+36,26.25,5,Moderate,6.5,Low Carb,48,5,Fatigue,48
+36,26.25,5,Moderate,6.5,Low Carb,27,3,Mood Swings,27
+36,26.25,5,Moderate,6.5,Low Carb,42,6,Bloating,42
+36,26.25,5,Moderate,6.5,Low Carb,29,5,Cramps,29
+36,26.25,5,Moderate,6.5,Low Carb,45,4,Cramps,45
+36,26.25,5,Moderate,6.5,Low Carb,47,7,Cramps,47
+42,23.81,2,High,7.3,Low Carb,28,7,Headache,28
+42,23.81,2,High,7.3,Low Carb,31,7,Bloating,31
+42,23.81,2,High,7.3,Low Carb,50,7,Headache,50
+42,23.81,2,High,7.3,Low Carb,43,4,Mood Swings,43
+42,23.81,2,High,7.3,Low Carb,32,3,Cramps,32
+42,23.81,2,High,7.3,Low Carb,43,3,Fatigue,43
+42,23.81,2,High,7.3,Low Carb,42,4,Mood Swings,42
+25,24.51,1,Low,8.0,Vegetarian,38,6,Fatigue,38
+25,24.51,1,Low,8.0,Vegetarian,30,5,Bloating,30
+25,24.51,1,Low,8.0,Vegetarian,33,5,Bloating,33
+25,24.51,1,Low,8.0,Vegetarian,31,3,Cramps,31
+25,24.51,1,Low,8.0,Vegetarian,31,5,Bloating,31
+25,24.51,1,Low,8.0,Vegetarian,42,6,Mood Swings,42
+25,24.51,1,Low,8.0,Vegetarian,36,3,Bloating,36
+25,24.51,1,Low,8.0,Vegetarian,36,3,Fatigue,36
+25,24.51,1,Low,8.0,Vegetarian,30,7,Mood Swings,30
+25,24.51,1,Low,8.0,Vegetarian,29,6,Mood Swings,29
+40,20.99,2,Low,8.2,Vegetarian,47,3,Cramps,47
+40,20.99,2,Low,8.2,Vegetarian,28,5,Bloating,28
+40,20.99,2,Low,8.2,Vegetarian,44,6,Cramps,44
+40,20.99,2,Low,8.2,Vegetarian,43,3,Fatigue,43
+40,20.99,2,Low,8.2,Vegetarian,42,6,Headache,42
+40,20.99,2,Low,8.2,Vegetarian,39,4,Bloating,39
+45,24.23,3,Low,8.3,High Sugar,33,7,Bloating,33
+45,24.23,3,Low,8.3,High Sugar,33,5,Headache,33
+45,24.23,3,Low,8.3,High Sugar,29,6,Fatigue,29
+45,24.23,3,Low,8.3,High Sugar,50,6,Fatigue,50
+45,24.23,3,Low,8.3,High Sugar,32,3,Bloating,32
+45,24.23,3,Low,8.3,High Sugar,35,7,Mood Swings,35
+45,24.23,3,Low,8.3,High Sugar,37,4,Bloating,37
+36,19.97,2,High,8.0,Balanced,28,3,Headache,28
+36,19.97,2,High,8.0,Balanced,45,6,Bloating,45
+36,19.97,2,High,8.0,Balanced,38,6,Cramps,38
+36,19.97,2,High,8.0,Balanced,43,6,Cramps,43
+36,19.97,2,High,8.0,Balanced,45,6,Headache,45
+36,19.97,2,High,8.0,Balanced,31,5,Bloating,31
+36,19.97,2,High,8.0,Balanced,49,5,Headache,49
+36,19.97,2,High,8.0,Balanced,42,6,Cramps,42
+44,22.52,5,High,8.5,Vegetarian,50,7,Headache,50
+44,22.52,5,High,8.5,Vegetarian,27,5,Cramps,27
+44,22.52,5,High,8.5,Vegetarian,33,3,Cramps,33
+44,22.52,5,High,8.5,Vegetarian,40,7,Bloating,40
+44,22.52,5,High,8.5,Vegetarian,36,7,Cramps,36
+44,22.52,5,High,8.5,Vegetarian,31,5,Fatigue,31
+44,22.52,5,High,8.5,Vegetarian,36,6,Fatigue,36
+44,22.52,5,High,8.5,Vegetarian,25,7,Cramps,25
+44,22.52,5,High,8.5,Vegetarian,33,5,Headache,33
+44,22.52,5,High,8.5,Vegetarian,42,6,Bloating,42
+44,22.52,5,High,8.5,Vegetarian,32,5,Cramps,32
+18,18.97,5,High,5.3,Vegetarian,34,7,Bloating,34
+18,18.97,5,High,5.3,Vegetarian,46,3,Fatigue,46
+18,18.97,5,High,5.3,Vegetarian,26,7,Cramps,26
+18,18.97,5,High,5.3,Vegetarian,48,5,Fatigue,48
+18,18.97,5,High,5.3,Vegetarian,35,6,Cramps,35
+18,18.97,5,High,5.3,Vegetarian,36,6,Fatigue,36
+18,18.97,5,High,5.3,Vegetarian,47,7,Mood Swings,47
+18,18.97,5,High,5.3,Vegetarian,26,5,Headache,26
+18,18.97,5,High,5.3,Vegetarian,29,6,Bloating,29
+18,18.97,5,High,5.3,Vegetarian,41,6,Headache,41
+18,18.97,5,High,5.3,Vegetarian,25,7,Fatigue,25
+18,18.97,5,High,5.3,Vegetarian,34,7,Bloating,34
+20,28.86,5,Moderate,5.1,Vegetarian,34,7,Headache,34
+20,28.86,5,Moderate,5.1,Vegetarian,27,5,Cramps,27
+20,28.86,5,Moderate,5.1,Vegetarian,36,7,Cramps,36
+20,28.86,5,Moderate,5.1,Vegetarian,45,6,Cramps,45
+20,28.86,5,Moderate,5.1,Vegetarian,38,5,Headache,38
+20,28.86,5,Moderate,5.1,Vegetarian,31,5,Mood Swings,31
+20,28.86,5,Moderate,5.1,Vegetarian,36,5,Mood Swings,36
+20,28.86,5,Moderate,5.1,Vegetarian,46,4,Headache,46
+20,28.86,5,Moderate,5.1,Vegetarian,32,3,Bloating,32
+30,26.66,1,High,6.9,High Sugar,38,6,Headache,38
+30,26.66,1,High,6.9,High Sugar,42,6,Bloating,42
+30,26.66,1,High,6.9,High Sugar,28,3,Headache,28
+30,26.66,1,High,6.9,High Sugar,28,7,Fatigue,28
+30,26.66,1,High,6.9,High Sugar,25,6,Fatigue,25
+30,26.66,1,High,6.9,High Sugar,33,5,Headache,33
+30,26.66,1,High,6.9,High Sugar,43,5,Bloating,43
+30,26.66,1,High,6.9,High Sugar,34,4,Mood Swings,34
+32,25.45,3,Low,6.5,High Sugar,46,7,Bloating,46
+32,25.45,3,Low,6.5,High Sugar,30,3,Bloating,30
+32,25.45,3,Low,6.5,High Sugar,34,6,Headache,34
+32,25.45,3,Low,6.5,High Sugar,48,6,Headache,48
+32,25.45,3,Low,6.5,High Sugar,34,3,Bloating,34
+32,25.45,3,Low,6.5,High Sugar,31,6,Fatigue,31
+32,25.45,3,Low,6.5,High Sugar,48,5,Mood Swings,48
+32,25.45,3,Low,6.5,High Sugar,26,6,Cramps,26
+32,25.45,3,Low,6.5,High Sugar,30,5,Fatigue,30
+32,25.45,3,Low,6.5,High Sugar,29,6,Bloating,29
+32,25.45,3,Low,6.5,High Sugar,25,5,Bloating,25
+32,25.45,3,Low,6.5,High Sugar,32,4,Mood Swings,32
+29,24.11,2,Moderate,8.4,Vegetarian,48,5,Mood Swings,48
+29,24.11,2,Moderate,8.4,Vegetarian,29,5,Mood Swings,29
+29,24.11,2,Moderate,8.4,Vegetarian,39,6,Headache,39
+29,24.11,2,Moderate,8.4,Vegetarian,31,3,Bloating,31
+29,24.11,2,Moderate,8.4,Vegetarian,27,4,Headache,27
+29,24.11,2,Moderate,8.4,Vegetarian,33,4,Bloating,33
+29,24.11,2,Moderate,8.4,Vegetarian,29,3,Cramps,29
+29,24.11,2,Moderate,8.4,Vegetarian,45,6,Headache,45
+29,24.11,2,Moderate,8.4,Vegetarian,43,6,Fatigue,43
+29,24.11,2,Moderate,8.4,Vegetarian,50,3,Cramps,50
+29,24.11,2,Moderate,8.4,Vegetarian,38,4,Mood Swings,38
+29,24.11,2,Moderate,8.4,Vegetarian,40,4,Bloating,40
+21,24.1,5,Low,8.6,Low Carb,33,4,Headache,33
+21,24.1,5,Low,8.6,Low Carb,29,5,Mood Swings,29
+21,24.1,5,Low,8.6,Low Carb,33,6,Cramps,33
+21,24.1,5,Low,8.6,Low Carb,35,4,Fatigue,35
+21,24.1,5,Low,8.6,Low Carb,36,4,Cramps,36
+21,24.1,5,Low,8.6,Low Carb,27,3,Fatigue,27
+21,24.1,5,Low,8.6,Low Carb,35,3,Bloating,35
+21,24.1,5,Low,8.6,Low Carb,49,5,Mood Swings,49
+21,24.1,5,Low,8.6,Low Carb,35,3,Mood Swings,35
+21,24.1,5,Low,8.6,Low Carb,46,5,Bloating,46
+20,21.13,4,Moderate,6.9,Low Carb,37,4,Headache,37
+20,21.13,4,Moderate,6.9,Low Carb,40,6,Cramps,40
+20,21.13,4,Moderate,6.9,Low Carb,38,7,Cramps,38
+20,21.13,4,Moderate,6.9,Low Carb,37,4,Cramps,37
+20,21.13,4,Moderate,6.9,Low Carb,35,7,Headache,35
+20,21.13,4,Moderate,6.9,Low Carb,38,4,Cramps,38
+20,21.13,4,Moderate,6.9,Low Carb,28,4,Headache,28
+20,21.13,4,Moderate,6.9,Low Carb,31,5,Fatigue,31
+20,21.13,4,Moderate,6.9,Low Carb,43,4,Fatigue,43
+20,21.13,4,Moderate,6.9,Low Carb,38,4,Cramps,38
+27,28.29,5,Low,5.6,Balanced,48,5,Headache,48
+27,28.29,5,Low,5.6,Balanced,26,3,Fatigue,26
+27,28.29,5,Low,5.6,Balanced,32,5,Fatigue,32
+27,28.29,5,Low,5.6,Balanced,46,6,Cramps,46
+27,28.29,5,Low,5.6,Balanced,33,4,Fatigue,33
+27,28.29,5,Low,5.6,Balanced,42,7,Fatigue,42
+27,28.29,5,Low,5.6,Balanced,44,5,Bloating,44
+44,19.78,3,Low,6.3,Balanced,39,7,Fatigue,39
+44,19.78,3,Low,6.3,Balanced,41,3,Mood Swings,41
+44,19.78,3,Low,6.3,Balanced,38,6,Mood Swings,38
+44,19.78,3,Low,6.3,Balanced,50,5,Fatigue,50
+44,19.78,3,Low,6.3,Balanced,29,3,Fatigue,29
+44,19.78,3,Low,6.3,Balanced,27,3,Fatigue,27
+44,19.78,3,Low,6.3,Balanced,32,7,Headache,32
+44,19.78,3,Low,6.3,Balanced,47,3,Bloating,47
+37,18.55,5,High,7.6,Vegetarian,26,7,Fatigue,26
+37,18.55,5,High,7.6,Vegetarian,28,6,Headache,28
+37,18.55,5,High,7.6,Vegetarian,32,6,Fatigue,32
+37,18.55,5,High,7.6,Vegetarian,34,4,Bloating,34
+37,18.55,5,High,7.6,Vegetarian,49,4,Cramps,49
+37,18.55,5,High,7.6,Vegetarian,32,6,Bloating,32
+37,18.55,5,High,7.6,Vegetarian,44,4,Mood Swings,44
+19,21.71,4,Moderate,5.7,Low Carb,47,7,Fatigue,47
+19,21.71,4,Moderate,5.7,Low Carb,26,5,Bloating,26
+19,21.71,4,Moderate,5.7,Low Carb,48,5,Bloating,48
+19,21.71,4,Moderate,5.7,Low Carb,31,3,Fatigue,31
+19,21.71,4,Moderate,5.7,Low Carb,34,5,Headache,34
+19,21.71,4,Moderate,5.7,Low Carb,29,7,Headache,29
+19,21.71,4,Moderate,5.7,Low Carb,50,3,Fatigue,50
+19,21.71,4,Moderate,5.7,Low Carb,49,7,Headache,49
+39,28.82,4,Moderate,6.4,Low Carb,40,6,Headache,40
+39,28.82,4,Moderate,6.4,Low Carb,45,7,Cramps,45
+39,28.82,4,Moderate,6.4,Low Carb,31,4,Mood Swings,31
+39,28.82,4,Moderate,6.4,Low Carb,28,4,Fatigue,28
+39,28.82,4,Moderate,6.4,Low Carb,43,4,Bloating,43
+39,28.82,4,Moderate,6.4,Low Carb,25,5,Fatigue,25
+39,28.82,4,Moderate,6.4,Low Carb,41,4,Cramps,41
+39,28.82,4,Moderate,6.4,Low Carb,45,4,Mood Swings,45
+39,28.82,4,Moderate,6.4,Low Carb,43,4,Bloating,43
+39,28.82,4,Moderate,6.4,Low Carb,26,5,Fatigue,26
+39,28.82,4,Moderate,6.4,Low Carb,50,7,Mood Swings,50
+22,21.41,5,Moderate,8.1,Low Carb,29,3,Mood Swings,29
+22,21.41,5,Moderate,8.1,Low Carb,35,4,Headache,35
+22,21.41,5,Moderate,8.1,Low Carb,35,5,Mood Swings,35
+22,21.41,5,Moderate,8.1,Low Carb,46,3,Bloating,46
+22,21.41,5,Moderate,8.1,Low Carb,49,5,Fatigue,49
+22,21.41,5,Moderate,8.1,Low Carb,42,4,Headache,42
+22,21.41,5,Moderate,8.1,Low Carb,40,6,Cramps,40

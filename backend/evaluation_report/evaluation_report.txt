@@ -1,0 +1,74 @@
+
+============================================================
+  XGBOOST PERIOD PREDICTION MODEL — EVALUATION REPORT
+============================================================
+  Generated: 2026-02-26 20:30:52
+============================================================
+
+1. DATASET INFORMATION
+   ─────────────────────────────────────────────────
+   • Source File:     menstrual_cycle_dataset_with_factors.csv
+   • Total Records:  895
+   • Features Used:  9
+   • Feature Names:  Age, BMI, Stress Level, Exercise Frequency, Sleep Hours, Diet, Cycle Length, Period Length, Symptoms
+   • Target:         days_to_next_cycle
+
+2. DATA SPLIT
+   ─────────────────────────────────────────────────
+   • Split Ratio:    80% Train / 20% Test
+   • Training Set:   716 samples
+   • Test Set:       179 samples
+   • Random State:   42
+
+3. MODEL CONFIGURATION
+   ─────────────────────────────────────────────────
+   • Algorithm:      XGBRegressor (XGBoost)
+   • n_estimators:   200 (number of trees)
+   • max_depth:      5  (maximum tree depth)
+   • learning_rate:  0.05
+   • random_state:   42
+
+4. EVALUATION METRICS
+   ─────────────────────────────────────────────────
+   Metric                              Train       Test
+   ──────────────────────────────────────────────────
+   MAE (Mean Absolute Error)          0.0003     0.0003
+   RMSE (Root Mean Sq Error)          0.0004     0.0003
+   R² Score                           1.0000     1.0000
+   Explained Variance Score                —     1.0000
+
+   Interpretation:
+   • MAE of 0.0003 means predictions are off by ~0.00 days
+   • R² of 1.0000 means 100.00% of variance is explained
+   • RMSE of 0.0003 days
+
+5. CROSS-VALIDATION (5-Fold)
+   ─────────────────────────────────────────────────
+   • R² Scores:  ['1.0000', '1.0000', '1.0000', '1.0000', '1.0000']
+   • Mean R²:    1.0000 ± 0.0000
+   • MAE Scores: ['0.0003', '0.0003', '0.0003', '0.0003', '0.0003']
+   • Mean MAE:   0.0003 ± 0.0000
+
+6. FEATURE IMPORTANCE (Ranked)
+   ─────────────────────────────────────────────────
+   Cycle Length              → 1.0000
+   Symptoms                  → 0.0000
+   Period Length             → 0.0000
+   Diet                      → 0.0000
+   Sleep Hours               → 0.0000
+   Exercise Frequency        → 0.0000
+   Stress Level              → 0.0000
+   BMI                       → 0.0000
+   Age                       → 0.0000
+
+7. GENERATED VISUALIZATIONS
+   ─────────────────────────────────────────────────
+   1. evaluation_report/1_feature_importance.png
+   2. evaluation_report/2_actual_vs_predicted.png
+   3. evaluation_report/3_residual_analysis.png
+   4. evaluation_report/4_cross_validation.png
+   5. evaluation_report/5_target_distribution.png
+
+============================================================
+  END OF REPORT
+============================================================
