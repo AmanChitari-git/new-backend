@@ -177,6 +177,7 @@ function PredictionContent() {
     const [isLoading, setIsLoading] = useState(true);
     const [loadingProgress, setLoadingProgress] = useState(0);
     const [error, setError] = useState<string | null>(null);
+    const [userId, setUserId] = useState<string | null>(null);
 
     useEffect(() => {
         const lastPeriodDate = searchParams.get("lastPeriodDate");
@@ -184,7 +185,9 @@ function PredictionContent() {
         const periodLength = parseInt(searchParams.get("periodLength") || "5");
         const age = parseInt(searchParams.get("age") || "25");
         const bmi = parseFloat(searchParams.get("bmi") || "22");
-        const symptomsCount = parseInt(searchParams.get("symptoms") || "0");
+        const name = searchParams.get("name") || "User";
+        const email = searchParams.get("email") || "user@example.com";
+        const symptoms = searchParams.get("symptoms") || "";
 
         if (!lastPeriodDate) {
             router.push("/onboarding/profile");
@@ -202,52 +205,105 @@ function PredictionContent() {
             });
         }, 200);
 
-        // Call the real XGBoost backend API
-        const fetchPrediction = async () => {
+        // First save user to database, then get prediction
+        const saveUserAndPredict = async () => {
             try {
-                const response = await fetch(`${API_URL}/predict`, {
-                    method: "POST",
-                    headers: { "Content-Type": "application/json" },
-                    body: JSON.stringify({
+                // Step 1: Check if user already exists
+                let existingUser = null;
+                try {
+                    const checkResponse = await fetch(`${API_URL}/users/email/${encodeURIComponent(email)}`);
+                    if (checkResponse.ok) {
+                        existingUser = await checkResponse.json();
+                        setUserId(existingUser.id);
+                    }
+                } catch (err) {
+                    // User doesn't exist, continue to create
+                }
+
+                let userData = existingUser;
+
+                // If user doesn't exist, create them
+                if (!existingUser) {
+                    const userPayload = {
+                        name,
+                        email,
                         age,
                         bmi,
                         cycle_length: cycleLength,
                         period_length: periodLength,
-                        symptoms: Array.from({ length: symptomsCount }, (_, i) => `symptom_${i}`),
                         last_period_date: lastPeriodDate,
-                    }),
-                });
+                        symptoms: symptoms.split(",").map(s => s.trim()).filter(Boolean)
+                    };
 
-                if (!response.ok) {
-                    throw new Error(`Server error: ${response.status}`);
+                    const userResponse = await fetch(`${API_URL}/users`, {
+                        method: "POST",
+                        headers: { "Content-Type": "application/json" },
+                        body: JSON.stringify(userPayload),
+                    });
+
+                    if (!userResponse.ok) {
+                        throw new Error(`Failed to save user: ${userResponse.status}`);
+                    }
+
+                    userData = await userResponse.json();
+                    setUserId(userData.id);
                 }
 
-                const data = await response.json();
+                // Step 2: Get prediction using user data (existing or newly created)
+                const predictionPayload = existingUser ? {
+                    age: existingUser.age,
+                    bmi: existingUser.bmi,
+                    cycle_length: existingUser.cycle_length,
+                    period_length: existingUser.period_length,
+                    last_period_date: existingUser.last_period_date,
+                    symptoms: existingUser.symptoms || []
+                } : {
+                    age,
+                    bmi,
+                    cycle_length: cycleLength,
+                    period_length: periodLength,
+                    last_period_date: lastPeriodDate,
+                    symptoms: symptoms.split(",").map(s => s.trim()).filter(Boolean)
+                };
 
-                if (data.error) {
-                    throw new Error(data.error);
+                const predictionResponse = await fetch(`${API_URL}/predict`, {
+                    method: "POST",
+                    headers: { "Content-Type": "application/json" },
+                    body: JSON.stringify(predictionPayload),
+                });
+
+                if (!predictionResponse.ok) {
+                    throw new Error(`Prediction failed: ${predictionResponse.status}`);
+                }
+
+                const predictionData = await predictionResponse.json();
+
+                if (predictionData.error) {
+                    throw new Error(predictionData.error);
                 }
 
                 const result = buildPredictionResult(
-                    data.next_period_date,
-                    data.predicted_days,
-                    lastPeriodDate,
-                    cycleLength,
-                    periodLength
+                    predictionData.next_period_date,
+                    predictionData.predicted_days,
+                    existingUser ? existingUser.last_period_date : lastPeriodDate,
+                    existingUser ? existingUser.cycle_length : cycleLength,
+                    existingUser ? existingUser.period_length : periodLength
                 );
 
                 setPrediction(result);
                 setLoadingProgress(100);
                 setTimeout(() => setIsLoading(false), 400);
             } catch (err) {
-                console.error("Prediction API error:", err);
+                console.error("Prediction error:", err);
                 setError(
-                    err instanceof Error ? err.message : "Failed to connect to prediction server"
+                    err instanceof Error ? err.message : "Failed to get prediction"
                 );
                 setLoadingProgress(100);
                 setTimeout(() => setIsLoading(false), 400);
             }
         };
+
+        saveUserAndPredict();
 
         fetchPrediction();
 
